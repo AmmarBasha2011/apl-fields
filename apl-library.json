@@ -1,0 +1,20 @@
+{
+  "name": "fields",
+  "package": "fields",
+  "version": "1.0.0",
+  "title": "مكتبة fields للغة APL",
+  "description": "مكتبة fields للغة APL. كلمات عربية للغة APL تلف حزمة fields.",
+  "entry": "fields_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fields"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fields"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fields"
+}
